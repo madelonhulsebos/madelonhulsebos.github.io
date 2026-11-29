@@ -8,13 +8,13 @@ on:
     paths:
       - "assets/**"
       - "_sass/**"
-      - "_scripts/**"
       - "**.bib"
       - "**.html"
       - "**.js"
       - "**.liquid"
       - "**/*.md"
       - "**.yml"
+      - "**.json"
       - "Gemfile"
       - "Gemfile.lock"
       - "!.github/workflows/axe.yml"
@@ -37,13 +37,13 @@ on:
     paths:
       - "assets/**"
       - "_sass/**"
-      - "_scripts/**"
       - "**.bib"
       - "**.html"
       - "**.js"
       - "**.liquid"
       - "**/*.md"
       - "**.yml"
+      - "**.json"
       - "Gemfile"
       - "Gemfile.lock"
       - "!.github/workflows/axe.yml"
@@ -81,6 +81,10 @@ jobs:
         with:
           python-version: "3.13"
           cache: "pip" # caching pip dependencies
+      - name: Install Python Dependencies 📦
+        run: pip install jinja2
+      - name: Run Update Script 📝
+        run: python scripts/reading-group/update_reading_group_site.py
       - name: Update _config.yml ⚙️
         uses: fjogeleit/yaml-update-action@main
         with:
