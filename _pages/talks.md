@@ -7,7 +7,7 @@ nav_order: 3
 
 ---
 
-Below, you can find a selection of talks, lectures, panels, and podcasts.
+Below, you can find a selection of talks, lectures, panels, and podcasts. 
 
 <h5><b>Talks</b></h5>
 
