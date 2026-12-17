@@ -188,7 +188,6 @@ exclude:
   - purgecss.config.js
   - README.md
   - readme_preview/
-  - vendor
 keep_files:
   - CNAME
   - .nojekyll

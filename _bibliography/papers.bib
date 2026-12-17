@@ -8,6 +8,7 @@
       author={Rohith Prabakaran and Daniel De Dios Allegue and Nour Shaheen and David Holzmuller and Madelon Hulsebos},
       year={2026},
       pdf={https://arxiv.org/pdf/2612.02222v1},
+      url={https://daniallegue.github.io/TSA},
       abstract={Tabular foundation models (TFMs) predict each test row by attending over a context of labelled training rows, so a prediction is only as good as the set of rows attention averages over. While these models perform well in low-data regimes, current state-of-the-art models employ context curation to generalize over larger datasets. Existing curation methods either sharpen attention with a temperature or shrink the context with nearest-neighbour retrieval. We prove that temperature scaling faces an inherent trade-off: a single scalar must balance suppressing the uninformative tail against preserving the attention mass over the entire informative set. Retrieval avoids this trade-off by explicitly selecting which samples enter the context in the first place. Yet in doing so, it uses row similarity as a proxy for the attention that the model would assign to each row. We address the limitations of both curation types with a new model-agnostic mechanism: Tabular Selective Attention (TSA). TSA learns a non-negative score for each test/training-row pair that reshapes the attention distribution into one that favours all informative samples rather than just a subset. Across different architectures, such as TabICLv2 and TabDPT, TSA outperforms existing curation methods on the TabArena benchmark. Leveraging these TSA scores to prune uninformative rows from context, we can speed up its inference while largely preserving accuracy. Code can be found at https://github.com/daniallegue/TSA.}
 }
 
@@ -98,7 +99,7 @@ to our paper is available at https://open-tabular-insight-extraction.github.io.}
 
 
 @inproceedings{wolff2025sqale,
-  title={{SQ}a{L}e: A large text-to-{SQL} corpus grounded in real schemas},
+  title={SQaLe: A large text-to-SQL corpus grounded in real schemas},
   author={Cornelius Wolff and Daniel Gomm and Madelon Hulsebos},
   booktitle={AI for Tabular Data workshop at EurIPS 2025},
   year={2025},
@@ -315,7 +316,7 @@ numpages = {14}
 }
 
 @ARTICLE{2021arXiv210906160G,
-       author = {{Gathani}, Sneha and {Hulsebos}, Madelon and {Gale}, James and {Haas}, Peter J. and {Demiralp}, {\c{C}}a{\u{g}}atay},
+       author = {Gathani, Sneha and Hulsebos, Madelon and Gale, James and Haas, Peter J. and Demiralp, Cagatay},
         title = "{Augmenting Decision Making via Interactive What-If Analysis}",
       journal = {arXiv e-prints},
      keywords = {Computer Science - Databases, Computer Science - Human-Computer Interaction, Computer Science - Machine Learning},
